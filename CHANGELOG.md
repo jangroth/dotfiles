@@ -6,6 +6,12 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+## [2026-11-29]
+
+### Changed
+
+- zsh: pass unmatched globs through in agent shells ([#149](../../pull/149))
+
 ## [2026-11-20]
 
 ### Changed
