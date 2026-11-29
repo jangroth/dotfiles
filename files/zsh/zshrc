@@ -40,6 +40,9 @@ setopt HIST_REDUCE_BLANKS        # Remove superfluous blanks before recording en
 setopt HIST_VERIFY               # Don't execute immediately upon history expansion.
 setopt HIST_BEEP
 
+# agent shells (Claude Code sets CLAUDECODE=1) pass unmatched globs through literally, as bash does
+[[ -n $CLAUDECODE ]] && setopt NO_NOMATCH
+
 # aws
 if command -v aws &> /dev/null; then
   export AWS_PAGER=""
