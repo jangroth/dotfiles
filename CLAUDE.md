@@ -38,6 +38,18 @@ make install
 - Linux uses `fdfind` (the Ubuntu package name); macOS uses `fd`. The Docker image symlinks `~/.local/bin/fd → fdfind`.
 - `$PROJECTS_HOME` resolves to `~/Projects` on macOS, `~` on Linux (set in `zprofile`).
 
-## Issues
+## Agent skills
 
-Tracked as GitHub issues with the triage labels from the user-level `CLAUDE.md`. `ready-for-agent` issues are picked up by the nightly routine.
+Use a Matt Pocock skill whenever one covers the task (spec, tickets, grilling, glossary/ADRs, triage, PR body, review), in place of hand-writing the equivalent. Many run only as slash commands (`/to-spec`, `/to-tickets`, `/grill-with-docs`, `/triage`): ask the user to run the command.
+
+### Issue tracker
+
+Read and write issues on `jangroth/dotfiles` with the `gh` commands in `docs/agents/issue-tracker.md`. `ready-for-agent` issues are picked up by the nightly routine.
+
+### Triage labels
+
+The default label names; see `docs/agents/triage-labels.md`.
+
+### Domain docs
+
+Single-context: `GLOSSARY.md` at the root, ADRs in `docs/adr/` written through `domain-modeling`. See `docs/agents/domain.md`.
