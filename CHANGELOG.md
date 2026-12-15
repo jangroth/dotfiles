@@ -6,6 +6,12 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+## [2026-12-15]
+
+### Changed
+
+- Adopt the Matt Pocock skills setup ([#150](../../pull/150))
+
 ## [2026-11-29]
 
 ### Changed
